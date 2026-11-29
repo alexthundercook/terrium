@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "terrium",
+  "version": "${version}",
+  "name": "Terrium",
+  "description": "Faster world generation with exactly vanilla output.",
+  "authors": [
+    "Alex Kapoulas"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/terrium",
+    "sources": "https://github.com/alexthundercook/terrium",
+    "issues": "https://github.com/alexthundercook/terrium/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/terrium/icon.png",
+  "environment": "*",
+  "accessWidener": "terrium.accesswidener",
+  "entrypoints": {
+    "main": [
+      "dev.terrium.mod.TerriumMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.3- <26.4-",
+    "java": ">=25"
+  },
+  "mixins": [
+    "terrium.mixins.json"
+  ]
+}

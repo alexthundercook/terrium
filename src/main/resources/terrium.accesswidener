@@ -1,0 +1,80 @@
+accessWidener v2 official
+accessible class net/minecraft/world/level/chunk/PalettedContainer$Data
+accessible field net/minecraft/world/level/levelgen/material/MaterialRuleContext expectedVolume Lnet/minecraft/world/level/levelgen/densityfunction/DensityVolume;
+accessible field net/minecraft/world/level/levelgen/material/MaterialRuleContext densitySamplers Lnet/minecraft/world/level/levelgen/densityfunction/DensitySamplerSet;
+accessible field net/minecraft/world/level/levelgen/synth/GradientNoise perms [B
+accessible field net/minecraft/world/level/levelgen/synth/GradientNoise offsetX D
+accessible field net/minecraft/world/level/levelgen/synth/GradientNoise offsetY D
+accessible field net/minecraft/world/level/levelgen/synth/GradientNoise offsetZ D
+accessible method net/minecraft/world/level/levelgen/synth/GradientNoise wrap (D)D
+accessible field net/minecraft/world/level/levelgen/synth/SmearedPerlinNoise fudgeYScale D
+accessible method net/minecraft/world/level/levelgen/material/MaterialRuleContext <init> (Lnet/minecraft/world/level/levelgen/material/MaterialSystem;Lnet/minecraft/world/level/levelgen/RandomState;Lnet/minecraft/world/level/levelgen/densityfunction/DensityVolume;Lnet/minecraft/world/level/levelgen/densityfunction/DensitySamplerSet;Ljava/util/function/Function;Lnet/minecraft/world/level/levelgen/WorldGenerationContext;Ljava/util/Set;)V
+accessible method net/minecraft/world/level/levelgen/material/MaterialRuleContext updateXZ (IIII)V
+accessible method net/minecraft/world/level/levelgen/material/MaterialRuleContext updateY (IIII)V
+accessible field net/minecraft/world/level/chunk/ChunkAccess heightmaps Ljava/util/Map;
+accessible field net/minecraft/world/level/chunk/LevelChunkSection nonEmptyBlockCount S
+accessible field net/minecraft/world/level/chunk/LevelChunkSection fluidCount S
+accessible field net/minecraft/world/level/chunk/LevelChunkSection tickingBlockCount S
+accessible field net/minecraft/world/level/chunk/LevelChunkSection tickingFluidCount S
+accessible field net/minecraft/world/level/chunk/PalettedContainer data Lnet/minecraft/world/level/chunk/PalettedContainer$Data;
+accessible field net/minecraft/world/level/chunk/PalettedContainer strategy Lnet/minecraft/world/level/chunk/Strategy;
+accessible field net/minecraft/world/level/levelgen/synth/NoiseStack layers [Lnet/minecraft/world/level/levelgen/synth/NoiseStack$Layer;
+accessible class net/minecraft/world/level/levelgen/synth/NoiseStack$Layer
+accessible class net/minecraft/world/level/levelgen/synth/NoiseStack$Perlin
+accessible class net/minecraft/world/level/levelgen/synth/NoiseStack$SmearedPerlin
+accessible field net/minecraft/world/level/biome/BiomeManager noiseBiomeSource Lnet/minecraft/world/level/biome/BiomeResolver;
+accessible field net/minecraft/world/level/levelgen/material/MaterialRuleContext biomeGetter Ljava/util/function/Function;
+accessible field net/minecraft/world/level/levelgen/densityfunction/DensityBuffer values [F
+accessible class net/minecraft/world/level/levelgen/densityfunction/SamplerContext$CacheCell
+accessible field net/minecraft/world/level/levelgen/densityfunction/SamplerContext$CacheCell volume Lnet/minecraft/world/level/levelgen/densityfunction/DensityVolume;
+accessible field net/minecraft/world/level/levelgen/densityfunction/SamplerContext$CacheCell buffer Lnet/minecraft/world/level/levelgen/densityfunction/ScopedDensityBuffer;
+accessible method net/minecraft/world/level/levelgen/densityfunction/SamplerContext getCacheCell (I)Lnet/minecraft/world/level/levelgen/densityfunction/SamplerContext$CacheCell;
+accessible method net/minecraft/world/level/chunk/PalettedContainer$Data <init> (Lnet/minecraft/world/level/chunk/Configuration;Lnet/minecraft/util/BitStorage;Lnet/minecraft/world/level/chunk/Palette;)V
+accessible method net/minecraft/world/level/chunk/Strategy getConfigurationForPaletteSize (I)Lnet/minecraft/world/level/chunk/Configuration;
+accessible method net/minecraft/world/level/levelgen/Heightmap setHeight (III)V
+accessible field net/minecraft/world/level/levelgen/Heightmap isOpaque Ljava/util/function/Predicate;
+accessible field net/minecraft/world/level/levelgen/structure/templatesystem/AnyOfRuleTest rules Ljava/util/List;
+accessible field net/minecraft/world/level/levelgen/structure/templatesystem/AllOfRuleTest rules Ljava/util/List;
+accessible field net/minecraft/world/level/levelgen/structure/templatesystem/NotRuleTest rule Lnet/minecraft/world/level/levelgen/structure/templatesystem/RuleTest;
+accessible field net/minecraft/world/level/levelgen/structure/templatesystem/RandomBlockMatchTest block Lnet/minecraft/world/level/block/Block;
+accessible field net/minecraft/world/level/levelgen/structure/templatesystem/RandomBlockStateMatchTest blockState Lnet/minecraft/world/level/block/state/BlockState;
+accessible method net/minecraft/server/level/WorldGenRegion warnIfReadOutsideWriteZone (II)V
+accessible field net/minecraft/world/level/biome/BiomeManager biomeZoomSeed J
+accessible class net/minecraft/world/level/biome/Climate$RTree
+accessible class net/minecraft/world/level/biome/Climate$RTree$Node
+accessible class net/minecraft/world/level/biome/Climate$RTree$SubTree
+accessible class net/minecraft/world/level/biome/Climate$RTree$Leaf
+accessible class net/minecraft/world/level/biome/Climate$DistanceMetric
+accessible field net/minecraft/world/level/biome/Climate$RTree root Lnet/minecraft/world/level/biome/Climate$RTree$Node;
+accessible field net/minecraft/world/level/biome/Climate$RTree lastResult Ljava/lang/ThreadLocal;
+accessible field net/minecraft/world/level/biome/Climate$RTree$SubTree children [Lnet/minecraft/world/level/biome/Climate$RTree$Node;
+accessible field net/minecraft/world/level/biome/Climate$RTree$Node parameterSpace [Lnet/minecraft/world/level/biome/Climate$Parameter;
+accessible field net/minecraft/world/level/biome/Climate$RTree$Leaf value Ljava/lang/Object;
+accessible method net/minecraft/world/level/biome/Climate$RTree$Node distance ([J)J
+accessible method net/minecraft/world/level/biome/Climate$RTree search (Lnet/minecraft/world/level/biome/Climate$TargetPoint;Lnet/minecraft/world/level/biome/Climate$DistanceMetric;)Ljava/lang/Object;
+accessible field net/minecraft/world/level/biome/Climate$ParameterList index Lnet/minecraft/world/level/biome/Climate$RTree;
+accessible field net/minecraft/world/level/levelgen/Heightmap data Lnet/minecraft/util/BitStorage;
+accessible field net/minecraft/world/level/levelgen/Heightmap chunk Lnet/minecraft/world/level/chunk/ChunkAccess;
+accessible field net/minecraft/world/level/levelgen/densityfunction/SamplerContext$CacheCell valueKey J
+accessible field net/minecraft/world/level/levelgen/densityfunction/SamplerContext$CacheCell value F
+accessible field net/minecraft/world/level/levelgen/XoroshiroRandomSource randomNumberGenerator Lnet/minecraft/world/level/levelgen/Xoroshiro128PlusPlus;
+accessible field net/minecraft/world/level/levelgen/XoroshiroRandomSource gaussianSource Lnet/minecraft/world/level/levelgen/MarsagliaPolarGaussian;
+accessible field net/minecraft/world/level/levelgen/Xoroshiro128PlusPlus seedLo J
+accessible field net/minecraft/world/level/levelgen/Xoroshiro128PlusPlus seedHi J
+accessible field net/minecraft/world/level/levelgen/material/MaterialRuleContext lastUpdateXZ J
+accessible field net/minecraft/world/level/levelgen/material/MaterialRuleContext lastMinSurfaceLevelUpdate J
+accessible field net/minecraft/world/level/levelgen/material/MaterialRuleContext minSurfaceLevel I
+accessible field net/minecraft/world/level/levelgen/LegacyRandomSource gaussianSource Lnet/minecraft/world/level/levelgen/MarsagliaPolarGaussian;
+accessible field net/minecraft/core/Holder$Reference tags Ljava/util/Set;
+accessible class net/minecraft/world/level/biome/Biome$ClimateSettings
+accessible field net/minecraft/world/level/biome/Biome climateSettings Lnet/minecraft/world/level/biome/Biome$ClimateSettings;
+accessible field net/minecraft/world/level/biome/Biome TEMPERATURE_NOISE Lnet/minecraft/world/level/levelgen/synth/Noise;
+accessible field net/minecraft/world/level/levelgen/heightproviders/UniformHeight minInclusive Lnet/minecraft/world/level/levelgen/VerticalAnchor;
+accessible field net/minecraft/world/level/levelgen/heightproviders/TrapezoidHeight minInclusive Lnet/minecraft/world/level/levelgen/VerticalAnchor;
+accessible field net/minecraft/world/level/levelgen/heightproviders/UniformHeight maxInclusive Lnet/minecraft/world/level/levelgen/VerticalAnchor;
+accessible field net/minecraft/world/level/levelgen/heightproviders/TrapezoidHeight maxInclusive Lnet/minecraft/world/level/levelgen/VerticalAnchor;
+accessible field net/minecraft/world/level/levelgen/feature/AbstractOreFeature size I
+accessible field net/minecraft/util/DelegateDataOutput parent Ljava/io/DataOutput;
+accessible field net/minecraft/world/level/chunk/ChunkGenerator featuresPerStep Ljava/util/function/Supplier;
+accessible field net/minecraft/world/level/levelgen/WorldgenRandom randomSource Lnet/minecraft/util/RandomSource;
+accessible field net/minecraft/world/level/levelgen/MarsagliaPolarGaussian haveNextNextGaussian Z
